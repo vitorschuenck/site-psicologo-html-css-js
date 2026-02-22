@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-bs-theme="dark">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Tiago Carvalho - Psicoterapeuta</title>
+	<link href="./bootstrap.css" rel="stylesheet">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+	<link
+		href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+		rel="stylesheet">
+	<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+	<style>
+		body {
+			background-color: #1A1816;
+			color: #D8D9D7;
+			font-family: "Inter", sans-serif;
+		}
+
+		.title-font {
+			font-family: "Instrument Serif", serif;
+		}
+
+		.btn-1 {
+			display: block;
+			border: none;
+			border-radius: 5px;
+			padding: 1.1rem;
+			text-transform: uppercase;
+			background: linear-gradient(90deg, #dec998 0%, #ae8644 100%);
+			color: #1a1816;
+			font-weight: bold;
+			text-decoration: none;
+			transition: 0.2s;
+			text-align: center;
+			box-shadow: 1px 10px 10px 3px rgba(0, 0, 0, 0.363);
+
+			&:hover {
+				box-shadow: 0px 0px 20px 5px #D1995C;
+			}
+
+		}
+
+		#header {
+			height: 80vh;
+
+			.header-img {
+				width: 50vw;
+				height: 80vh;
+				background: rgba(0, 0, 0, 0.48);
+				object-fit: cover;
+				right: 0;
+				position: absolute;
+				display: block;
+				z-index: 0;
+				opacity: 0.3;
+			}
+
+			.header-content {
+				position: relative;
+				z-index: 1000;
+			}
+
+			.header-text {
+				justify-content: center;
+			}
+
+			.img-logo {
+				width: 40%;
+			}
+
+		}
+
+		@media (min-width:1280px) {
+			.header-content.col-12::after {
+				content: "";
+				position: absolute;
+				top: 0;
+				bottom: 0;
+				left: 50%;
+				width: 30px;
+				background: linear-gradient(to right, #1A1816 0%, rgba(1, 1, 1, 0.194) 50%, transparent 100%);
+			}
+		}
+
+		@media(max-width: 500px) {
+
+			#header {
+				height: 50vh;
+
+				.header-img {
+					width: 100%;
+					height: 50vh;
+				}
+
+				.header-content {
+					position: relative;
+					z-index: 1000;
+					text-align: center;
+				}
+
+				.header-text {
+					justify-content: space-between;
+				}
+
+				.img-logo {
+					width: 80%;
+				}
+			}
+
+		}
+
+
+
+
+		.cortitulo {
+			color: #ae8644;
+		}
+
+		#section3 {
+			background: linear-gradient(to bottom, #1a1816, #111311 10%);
+			padding-top: 4rem;
+
+			.section3-card {
+				background: linear-gradient(16deg, #B88348, #EEB373);
+				border-radius: 2rem;
+				padding: 2rem 1.5rem;
+				height: 95%;
+				display: flex;
+				flex-direction: column;
+				text-align: center;
+				box-shadow: 2px 2px 5px rgba(238, 178, 115, 0.5);
+
+				h4 {
+					color: #1a1816;
+					margin-bottom: 2rem;
+				}
+			}
+		}
+
+		.depoimento-cont {
+			background: linear-gradient(to bottom, #111311, #1a1816 20%);
+
+			.slide-container {
+
+				img {
+					width: 400px;
+					height: 400px;
+					object-fit: cover;
+				}
+			}
+
+			.section4-grid {
+				.section4-card {
+					border-radius: 2rem;
+					padding: 2rem 1.5rem;
+					height: 95%;
+					display: flex;
+					flex-direction: column;
+					text-align: center;
+					box-shadow: 2px 2px 5px rgba(238, 178, 115, 0.5);
+
+					hr {
+						width: 50%;
+						border-width: 2px;
+						border-color: #1a1816;
+						margin: 6px 0px;
+					}
+				}
+
+				.col-12:nth-child(1) .section4-card {
+					background-color: #E5AB6C;
+					color: black;
+				}
+
+				.col-12:nth-child(2) .section4-card {
+					background-color: #F6C38B;
+					color: black;
+				}
+
+				.col-12:nth-child(3) .section4-card {
+					background-color: #E4E1E1;
+					color: black;
+				}
+			}
+		}
+
+		#section-modulos {
+			padding: 5rem 0 0 0;
+			background-color: #D8D9D7;
+			color: #1a1816;
+			font-size: 1.5rem;
+
+			#card-modulos {
+				h4 {
+					color: #B88348;
+				}
+
+				.row {
+					margin-top: 5rem;
+					margin-bottom: 5rem;
+
+					&:nth-child(odd) {
+						>div:nth-child(1) {
+							text-align: center;
+							font-size: 2.3rem;
+							background-color: black;
+							color: #D8D9D7;
+							border-radius: 3rem;
+							display: flex;
+							align-items: center;
+							justify-content: center;
+						}
+					}
+
+					&:nth-child(even) {
+						text-align: right;
+
+						>div:nth-child(2) {
+
+							background-color: black;
+							text-align: center;
+							font-size: 2.3rem;
+							color: #D8D9D7;
+							border-radius: 3rem;
+							display: flex;
+							align-items: center;
+							justify-content: center;
+
+						}
+					}
+
+				}
+			}
+		}
+
+		#section6 {
+			background-color: #111311;
+
+			h1 {
+				color: #ae8644;
+			}
+
+			.sec6-img {
+				background-image: url(./imagens/2.jpg);
+				height: 100vh;
+				background-position: center top;
+				background-size: 80%;
+			}
+
+		}
+
+		#section7-valores {
+			h1 {
+				color: #ae8644;
+			}
+
+			.preco {
+				font-size: 2rem;
+				font-weight: bold;
+				color: #ae8644;
+			}
+		}
+
+		#section7-garantia {
+			background-color: #111311;
+			min-height: 90vh;
+			display: flex;
+			align-items: center;
+			justify-content: center;
+
+
+			#box-garantia {
+				color: #1A1816;
+				padding: 20px;
+				background-color: #D8D9D7;
+				border-radius: 7px;
+			}
+
+			.garantia-img {
+				img {
+					width: 200px;
+					height: 200px;
+				}
+			}
+		}
+
+		#accordionFlushExample {
+			.accordion-item {
+				background: transparent !important;
+
+				.accordion-header {
+					button {
+						background: transparent;
+						font-weight: bold;
+						color: #ffffff;
+						box-shadow: unset;
+					}
+				}
+			}
+		}
+
+		.btn-zap {
+			background-color: green;
+			transition: 0.3s;
+			text-decoration: none;
+			color: white;
+
+			&:hover {
+				background-color: rgb(2, 163, 2);
+			}
+		}
+	</style>
+	<script defer src="./script.js"></script>
+</head>
+
+<body class="overflow-x-hidden">
+	<a style=" z-index: 9999; border-radius: 50%; border: none; padding: 1rem; position: fixed; right: 1rem;
+	bottom: 1rem;" class="btn-zap"
+		href="https://api.whatsapp.com/send?phone=5555992613030&text=Ol%C3%A1%2C%20sou%20aluno%20e%20quero%20o%20desconto%20exclusivo%20do%20Tiago%20Carvalho.">
+		<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-whatsapp"
+			viewBox="0 0 16 16">
+			<path
+				d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232" />
+		</svg>
+	</a>
+	<section class="container-fluid" id="header">
+
+		<img src="./imagens/imgcabecalho.jpg" class="header-img">
+
+		<div class="row gx-0 h-100 header-content">
+
+			<div class="col-12 col-lg-6 align-content-center">
+				<div class="d-flex flex-column h-100 header-text ps-lg-5">
+					<div>
+						<img src="./imagens/logo.png" class="img-logo img-fluid mt-4 mx-auto d-block mb-4">
+					</div>
+
+					<div>
+						<h1 class="h2 my-3">
+							Você não precisa continuar vivendo no modo sobrevivência.
+						</h1>
+						<h2 class="h2 my-3">
+							Chegou a hora de reconstruir o que a rotina quebrou.
+						</h2>
+
+						<div class="w-100 px-2 mt-5">
+							<a class="btn-1" href="https://pay.hotmart.com/L101838950F?bid=1760035797582">Quero
+								reconstruir
+								minha
+								rotina</a>
+						</div>
+					</div>
+				</div>
+			</div>
+
+		</div>
+
+	</section>
+
+
+	<section class="py-5 container-fluid">
+		<div class="row">
+			<div class="col-12">
+				<div class="row justify-content-center">
+					<div class="col-12 col-lg-5">
+						<h1 class="title-font text-center cortitulo mb-4">Você não chegou aqui por acaso... </h1>
+						<p>Eu sei que você já sentiu que precisa de ajuda emocional, mas acabou adiando isso por falta
+							de tempo,
+							medo de
+							julgamento ou por achar que “dá pra aguentar mais um pouco”.</p>
+						<p>A verdade é que ninguém sustenta ansiedade, sobrecarga emocional ou conflitos internos por
+							muito tempo
+							sem
+							pagar um preço, seja no trabalho, nos relacionamentos ou na própria saúde.
+						<p>E não, não é fraqueza procurar ajuda.Você só não teve, até agora, o apoio certo, no momento
+							certo. <br>
+							Por isso, reforço: <strong>você não chegou até aqui por acaso.</strong></p>
+					</div>
+				</div>
+				<div class="row justify-content-center">
+					<div class="col-12 col-lg-5">
+						<h1 class="title-font text-center cortitulo mb-4 mt-4">Uma vida emocionalmente equilibrada (em
+							todos
+							os
+							sentidos).
+						</h1>
+						<p>
+							Imagine acordar com mais clareza mental, sem aquela sensação constante de peso, aperto no
+							peito ou
+							cansaço
+							emocional.</p>
+
+						<p>Imagine conseguir lidar melhor com seus pensamentos, emoções e relações — sem explosões, sem
+							culpa
+							excessiva,
+							sem se cobrar o tempo todo.</p>
+
+						<p>Imagine ter um espaço seguro para falar sobre o que sente, sem julgamentos, com alguém
+							preparado para
+							ouvir,
+							orientar e ajudar você a encontrar caminhos mais saudáveis.</p>
+
+						<p> Imagine viver com mais leveza, segurança emocional e autonomia para tomar decisões
+							importantes da
+							sua vida.
+							Isso não é utopia.</p>
+						<p> <strong>Isso é processo terapêutico bem conduzido.</strong></p>
+
+					</div>
+				</div>
+				<div class="row justify-content-center">
+					<div class="col-12 col-lg-5">
+						<h1 class="title-font text-center cortitulo mb-4 mt-4">Chegou a hora de cuidar da sua
+							mente com a
+							seriedade que ela
+							merece. </h1>
+						<p>
+							<strong>A decisão está nas suas mãos.</strong> <br>
+							Um passo pode mudar profundamente a forma como você se sente, pensa e vive <strong
+								class="cortitulo">a
+								partir
+								de agora.</strong>
+						</p>
+
+						<p>Você não precisa enfrentar tudo sozinho(a).
+							Buscar ajuda psicológica é um ato de coragem, maturidade e
+							responsabilidade consigo mesmo(a).</p>
+
+						<p>O que falta?
+							Um acompanhamento profissional, ético e baseado em técnicas comprovadas da Psicologia,
+							conduzido por
+							um
+							psicólogo preparado para ajudar você a compreender suas dores e construir soluções reais.
+						</p>
+
+						<p>Aqui, você encontra acolhimento, escuta qualificada e um plano terapêutico personalizado,
+							respeitando
+							sua
+							história, seu tempo e suas necessidades.
+						</p>
+
+					</div>
+				</div>
+				<div class="row justify-content-center gy-4">
+					<div class="col-12 col-lg-5 mt-5">
+						<a class="btn-1" href="https://pay.hotmart.com/L101838950F?bid=1760035797582">Quero iniciar meu
+							acompanhamento
+							psicológico</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="section3" class="container-fluid">
+		<div class="row justify-content-center">
+			<div class="col-12 col-lg-6">
+				<h2 class="cortitulo title-font text-center">A habilidade mais valiosa do mundo moderno:</h2>
+				<h1 class="cortitulo title-font text-center mb-4">Domínio Próprio</h1>
+				<p>Tudo o que você precisa para crescer na carreira, nos relacionamentos e na vida é uma mente que não
+					desiste e
+					não se entrega a prazeres momentâneos.</p>
+				<p class="mb-4">
+					Enquanto a maioria das pessoas vive no "piloto automático", engajadas em vícios e distrações, você
+					estará
+					construindo uma vantagem injusta: <strong>a capacidade de fazer o que precisa ser feito,
+						independente da
+						vontade.</strong>
+				</p>
+				<h2 class="cortitulo title-font mb-4 text-center">O "Mapa de Saída" perfeito para o seu momento</h2>
+				<p>Todo mundo fala em "sucesso", mas poucos falam da base emocional necessária para sustentá-lo.
+				</p>
+				<p class="text-center"> Aqui está o que definirá sua nova realidade:</p>
+			</div>
+		</div>
+		<div class="row justify-content-center">
+			<div class="col-12 col-lg-9">
+				<div class="row justify-content-center">
+					<div class="col-12 col-lg-3">
+						<div class="section3-card">
+							<h4 class="title-font">Fim da Procrastinação Crônica</h4>
+							<p>Você aprenderá a vencer a inércia. Não é sobre "motivação", é sobre agir apesar dela.</p>
+						</div>
+					</div>
+					<div class="col-12 col-lg-3">
+						<div class="section3-card">
+							<h4 class="title-font">Relacionamentos Sólidos</h4>
+							<p>Chega de ciúmes retroativos, dependência emocional e cobranças infantis. Você aprenderá a
+								amar de
+								forma adulta e madura.</p>
+						</div>
+					</div>
+					<div class="col-12 col-lg-3">
+						<div class="section3-card">
+							<h4 class="title-font">Uma mente à prova de crises</h4>
+							<p>O mundo pode cair lá fora. Se você tiver estrutura interna, você não apenas sobrevive,
+								você
+								lidera.</p>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="section4" class="depoimento-cont container-fluid pb-5">
+		<div class="row justify-content-center">
+			<div class="col-12">
+				<h1 class="title-font cortitulo text-center mb-4 mt-5">Eles entenderam isso e <span
+						class="text-decoration-underline">saíram
+						do buraco.</span></h1>
+			</div>
+			<div class="col-12 col-lg-6 text-center">
+
+				<div id="slide-depoimentos" class="swiper" style="max-width: 100%">
+					<div class="slide-container swiper-wrapper text-center" style="max-width: 100%">
+						<div class="slide-item swiper-slide"><img style="object-fit: contain;" src="./imagens/dep1.png">
+						</div>
+						<div class="slide-item swiper-slide"><img style="object-fit: contain;" src="./imagens/dep2.png">
+						</div>
+						<div class="slide-item swiper-slide"><img style="object-fit: contain;" src="./imagens/dep3.png">
+						</div>
+						<div class="slide-item swiper-slide"><img style="object-fit: contain;" src="./imagens/dep4.png">
+						</div>
+					</div>
+				</div>
+			</div>
+
+			<div class="col-12 col-lg-8">
+				<div>
+					<h1 class="cortitulo title-font text-center mt-5">O treinamento que vai reestruturar sua psique
+						(Anote!)</h1>
+				</div>
+				<div>
+					<p class="text-center mt-3 mb-4">Nos seus planos, este seria o ano da mudança. <br>Concretize este
+						sonho com
+						um método clínico, não com
+						autoajuda barata.</p>
+				</div>
+				<div class="row justify-content-center ">
+					<div class="col-12 col-lg-10">
+						<div class="row justify-content-center section4-grid">
+							<div class="col-12 col-lg-4">
+								<div class="section4-card">
+									<h4 class="title-font">Sem Enrolação</h4>
+									<hr>
+									<p>Não tem papo de "tudo vai dar certo" ou repetição de clichês. É psicologia
+										clínica aplicada à
+										realidade.</p>
+								</div>
+							</div>
+							<div class="col-12 col-lg-4">
+								<div class="section4-card">
+									<h4 class="title-font">Direto ao Ponto</h4>
+									<hr>
+									<p>Mais de 60 horas de conteúdo denso, focado na raiz do problema, não apenas nos
+										sintomas.</p>
+								</div>
+							</div>
+							<div class="col-12 col-lg-4">
+								<div class="section4-card">
+									<h4 class="title-font">Suporte Humano</h4>
+									<hr>
+									<p>Diferente de cursos gravados onde você é um número, aqui você tem suporte direto
+										para não caminhar
+										sozinho.</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</section>
+
+	<section id="section-modulos" class="container-fluid title-font">
+		<h1 class="text-center">O programa completo</h1>
+		<div class="row justify-content-center" id="card-modulos">
+			<div class="col-12 col-lg-8">
+				<div class="row">
+					<div class="col-12 col-lg-5">
+						<p>Módulo I: <br> Fundamentos da Estrutura Mental</p>
+					</div>
+					<div class="col-12 col-lg-7">
+						<h4>Sessões 01-10</h4>
+						<p>Entenda as bases do seu sofrimento.
+							Vamos dissecar o apego emocional, os pensamentos obsessivos e, principalmente, o ciclo do
+							vício.
+							Você aprenderá o conceito de "Masculinidade Objetiva" e como parar de buscar controle
+							tentando controlar
+							tudo.</p>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-12 col-lg-7">
+						<h4>Sessões 11-20</h4>
+						<p>Aqui aprofundamos nas camadas da personalidade.
+							Você vai entender o real propósito das emoções, como lidar com a ideação suicida e o
+							paradoxo do
+							autoconhecimento. É a fase de ganhar "densidade" e parar de ser superficial.</p>
+					</div>
+					<div class="col-12 col-lg-5">
+						<p>Módulo II:<br> O Propósito e as Emoções</p>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-12 col-lg-5">
+						<p class="pt-2">Módulo III: <br> Vencendo a Inércia e a Realidade</p>
+					</div>
+					<div class="col-12 col-lg-7">
+						<h4>Sessões 21-30</h4>
+						<p>Foco total em produtividade real e rotina.
+							Vamos matar a procrastinação, entender a insatisfação profissional e a baixa autoestima.
+							Você vai aprender
+							a olhar para a realidade como ela é, parando de ser um fugitivo da própria vida.</p>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-12 col-lg-7">
+						<h4>Sessões 31-40</h4>
+						<p>A transição final de criança para adulto.
+							Vamos falar sobre coragem, covardia e como a modernidade destrói o sentido das coisas. É
+							aqui que você
+							constrói o "Império da Virtude" dentro de si e para de reagir feito uma barata tonta aos
+							problemas.</p>
+					</div>
+					<div class="col-12 col-lg-5">
+						<p>Módulo IV: <br> Maturidade e Virtudes</p>
+					</div>
+				</div>
+				<div class="row">
+					<div class="col-12 col-lg-5">
+						<p class="pt-2">Módulo V: <br> O Sentido Final (Transcendência)</p>
+					</div>
+					<div class="col-12 col-lg-7">
+						<h4>Sessões 41-52</h4>
+						<p>O fechamento do mapa. Meditação, o sentido da vida, planejamento biográfico e figuras
+							solares. Você sairá
+							daqui com um plano claro de quem você vai ser até o fim dos seus dias.</p>
+					</div>
+				</div>
+			</div>
+
+		</div>
+	</section>
+
+	<section id="section6" class="container-fluid px-0">
+		<div class="row align-items-center">
+			<div class="col-12 col-lg-6">
+				<div class="px-5">
+					<h1 class="title-font text-center mb-4">Veja quem você será <br> daqui a alguns meses:</h1>
+					<p class="fw-bolder">Habilidades e Conquistas</p>
+					<ul>
+						<li>Controle Emocional: Capacidade de sentir ansiedade e agir mesmo assim.</li>
+						<li>Foco Laser: Fim do vício em telas e dopamina rápida.</li>
+						<li>Maturidade: Relacionamentos baseados em entrega, não em carência.</li>
+						<li>Propósito: Clareza absoluta sobre qual é a sua única obrigação na vida.</li>
+					</ul>
+				</div>
+			</div>
+			<div class="col-12 col-lg-6 sec6-img">
+			</div>
+		</div>
+
+
+
+	</section>
+
+	<section id="section7-valores" class="container-fluid">
+		<div class="row justify-content-center">
+			<div class="col-12 col-lg-9">
+				<div class="row justify-content-center">
+					<div class="col-12 text-center">
+						<h1 class="title-font mt-5">Comece agora mesmo!</h1>
+						<p>Dedique este ano a você, instalando uma nova estrutura mental.</p>
+						<p>De <span
+								style="font-size: x-large; text-decoration: line-through; text-decoration-color: #E7004C; text-decoration-thickness: 3px;">R$1.077,00</span>
+							por</p>
+					</div>
+					<div class="col-12 text-center col-lg-5">
+						<div class="my-5">
+							<p>Melhor preço à vista</p>
+							<p class="preco">R$497,00</p>
+						</div>
+					</div>
+					<div class="col-12 col-lg-1 mt-5">
+						<hr style="width: 1px; height: 100px; background-color: #D8D9D7; margin: auto;">
+					</div>
+					<div class="col-12 text-center col-lg-5">
+						<div class="my-5">
+							<p>ou no cartão em <span style="color: #ae8644; font-weight: bold;">12x de</span></p>
+							<p class="preco">R$51,40</p>
+						</div>
+					</div>
+					<div class="col-12">
+						<a class="btn-1 mb-4" style="margin: 0 15rem;"
+							href="https://pay.hotmart.com/L101838950F?bid=1760035797582">Liberar meu acesso
+							vitalício</a>
+					</div>
+				</div>
+			</div>
+		</div>
+
+	</section>
+
+	<section id="section7-garantia" class="container-fluid">
+		<div class="row justify-content-center" id="">
+			<div class="col-12 col-lg-8" id="box-garantia">
+				<div class="row align-items-center">
+					<div class="col-12">
+						<h1 class="text-center title-font cortitulo mt-2">Termo de Garantia</h1>
+					</div>
+					<div class="col-12 col-lg-7">
+						<p>No ato da inscrição, reconheceremos oficialmente a sua garantia, junto aos órgãos do
+							consumidor.
+							<br> O que isso significa? Se dentro de 7 dias após a sua inscrição, você sentir que o curso
+							não atendeu
+							às
+							suas expectativas ou que não era aquilo que estava procurando, basta solicitar o reembolso
+							na plataforma
+							e
+							nós devolveremos 100% do valor que você investiu.
+							<br><span style="font-weight: bold;">Sem burocracias, nem explicações!</span>
+						</p>
+					</div>
+					<div class="col-12 col-lg-5 text-center">
+						<div class="garantia-img">
+							<img src="./imagens/garantia.png">
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="section8-duvidas" class="container-fluid py-5">
+		<div class="row justify-content-center">
+			<div class="col-12 col-lg-8">
+				<h1 class="title-font text-center cortitulo mb-3">FAQ - PERGUNTAS FREQUENTES</h1>
+				<div class="accordion accordion-flush accordion-dark" id="accordionFlushExample">
+					<div class="accordion-item">
+						<h2 class="accordion-header">
+							<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+								data-bs-target="#flush-collapseOne" aria-expanded="false"
+								aria-controls="flush-collapseOne">
+								Quais são as formas de pagamento disponíveis?
+							</button>
+						</h2>
+						<div id="flush-collapseOne" class="accordion-collapse collapse"
+							data-bs-parent="#accordionFlushExample">
+							<div class="accordion-body">Para oferecer as melhores oportunidades para todos, você
+								consegue realizar a
+								sua inscrição com pagamento via PIX, boleto bancário, saldo Hotmart ou cartão de crédito
+								em até 10x.
+								Você também pode dividir o pagamento em até 2 cartões de crédito.
+							</div>
+						</div>
+					</div>
+					<div class="accordion-item">
+						<h2 class="accordion-header">
+							<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+								data-bs-target="#flush-collapseTwo" aria-expanded="false"
+								aria-controls="flush-collapseTwo">
+								Por quanto tempo vou ter acesso?
+							</button>
+						</h2>
+						<div id="flush-collapseTwo" class="accordion-collapse collapse"
+							data-bs-parent="#accordionFlushExample">
+							<div class="accordion-body">Você terá acesso vitalício para conseguir acessar e aproveitar
+								muito o
+								conteúdo. Durante esse período é possível assistir cada uma das aulas quantas vezes
+								desejar.
+							</div>
+						</div>
+					</div>
+					<div class="accordion-item">
+						<h2 class="accordion-header">
+							<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+								data-bs-target="#flush-collapseThree" aria-expanded="false"
+								aria-controls="flush-collapseThree">
+								E se eu não gostar, posso cancelar a compra?
+							</button>
+						</h2>
+						<div id="flush-collapseThree" class="accordion-collapse collapse"
+							data-bs-parent="#accordionFlushExample">
+							<div class="accordion-body">Não se preocupe, nós oferecemos uma garantia incondicional de 7
+								dias. Você
+								pode experimentar o conteúdo dentro desse período e, se não se adaptar ou sentir que não
+								foi feito para
+								você, é só solicitar o cancelamento e reembolso do valor dentro desse prazo.
+							</div>
+						</div>
+					</div>
+				</div>
+
+			</div>
+		</div>
+	</section>
+
+	<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+	<script>
+		window.mySlide = new Swiper("#slide-depoimentos", {
+			effect: "cards",
+			grabCursor: true,
+			cardsEffect: {
+				slideShadows: false,
+				rotate: true,
+				perSlideOffset: 20,
+			},
+			keyboard: {
+				enabled: true,
+				onlyInViewport: false,
+			},
+			autoplay: {
+				delay: 2000,
+			}
+
+		});
+	</script>
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+		integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+		crossorigin="anonymous"></script>
+</body>
+
+</html>
