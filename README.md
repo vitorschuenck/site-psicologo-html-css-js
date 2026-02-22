@@ -1,2 +1,2 @@
-# site-psicologo-html-css-js
+# site-psicólogo-html-css-js
 Site feito para curso online do nicho de psicologia
